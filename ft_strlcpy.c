@@ -3,19 +3,19 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcpy.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
+/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:10:50 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/10 08:11:48 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 10:13:12 by muhammek         ###   ########.tr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t  ft_strlcpy(char *dst, const char *src, size_t dsize)
+size_t	ft_strlcpy(char *dst, const char *src, size_t dsize)
 {
-	size_t  i;
-	size_t  len;
+	size_t	i;
+	size_t	len;
 
 	len = 0;
 	while (*(src + len) != '\0')

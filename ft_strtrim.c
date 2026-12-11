@@ -3,34 +3,35 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
+/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 23:49:05 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/10 00:22:10 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 10:58:29 by muhammek         ###   ########.tr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stdint.h>
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
-	char	*ps;
-	char	*pe;
-	size_t	i;
-	size_t	jump;
+	size_t is;
+	size_t ie;
+	char	*p;
 
-	ps = NULL;
-	pe = NULL;
-	jump = 0;
-	i = 0;
-	while (*(s1 + i) != '\0')
-	{
-		if (*(s1 + i) != *(set + jump) && !ps)
-		{
-				ps = s1 + i;
-				jump++;
-				i = 0;
-		}
-		else if ()
-	}
+	if (!s1 || !set)
+		return (NULL);
+	is = 0;
+	while (*(s1 + is) != '\0' && ft_strchr(set, *(s1 + is)) != NULL)
+		is++;
+	ie = ft_strlen(s1);
+	while (ie > is && ft_strchr(set, *(s1 + ie - 1)) != NULL)
+		ie--;
+	if (ie - is >= SIZE_MAX - 1)
+		return (NULL);
+	p = malloc(ie - is + 1);
+	if (!p)
+		return (NULL);
+	ft_strlcpy(p, s1 + is, ie - is + 1);
+	return (p);
 }

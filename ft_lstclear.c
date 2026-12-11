@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstclear.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
+/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:50:18 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/09 18:17:16 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 12:04:49 by muhammek         ###   ########.tr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,13 +16,14 @@ void	ft_lstclear(t_list **lst, void (*del)(void *))
 {
 	t_list	*temp;
 
-	if (!lst || !*lst || !del)
+	if (!lst || !*lst)
 		return ;
 	while (*lst)
 	{
 		temp = (*lst)->next;
-		del((*lst)->content);
-		free(lst);
+		if (del)
+			del((*lst)->content);
+		free(*lst);
 		*lst = temp;
 	}
 }

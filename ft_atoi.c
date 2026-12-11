@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
+/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 20:05:52 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/04 14:26:26 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 10:13:05 by muhammek         ###   ########.tr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 int	ft_atoi(const char *str)
 {
-	size_t		i;
-	int			sign;
-	int			ret;
+	size_t	i;
+	int		sign;
+	int		ret;
 
 	i = 0;
 	sign = 1;

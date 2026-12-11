@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strrchr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
+/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 03:30:48 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/08 03:41:15 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 10:13:10 by muhammek         ###   ########.tr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*fT_strrchr(const char *s, int c)
+char	*ft_strrchr(const char *s, int c)
 {
 	size_t	i;
 

@@ -3,20 +3,27 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putnbr_fd.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
+/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 11:16:54 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/07 11:24:13 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 10:15:14 by muhammek         ###   ########.tr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <limits.h>
 
 void	ft_putnbr_fd(int n, int fd)
 {
-	if (n == -2147483648)
+	char	*mn;
+
+	if (n == INT_MIN)
 	{
-		ft_putstr_fd("-2147483648", fd);
+		mn = ft_itoa(INT_MIN);
+		if (!mn)
+			return ;
+		ft_putstr_fd(mn, fd);
+		free(mn);
 		return ;
 	}
 	else if (n < 0)

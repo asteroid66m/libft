@@ -14,7 +14,7 @@
 
 unsigned int	ft_lstsize(t_list *lst)
 {
-	unsigned int		i;
+	unsigned int	i;
 
 	if (!lst)
 		return (0);

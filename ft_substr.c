@@ -3,14 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_substr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
+/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 18:58:29 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/10 12:21:50 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 10:13:03 by muhammek         ###   ########.tr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stdlib.h>
 
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
@@ -24,10 +25,10 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		return (ft_calloc(1, 1));
 	if (len > slen - start)
 	{
-		ps = ft_malloc(slen - start + 1);
+		ps = malloc(slen - start + 1);
 		if (!ps)
 			return (NULL);
-			ft_strlcpy(ps, s + start, slen - start + 1);
+		ft_strlcpy(ps, s + start, slen - start + 1);
 		return (ps);
 	}
 	else
