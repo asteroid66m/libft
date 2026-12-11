@@ -39,7 +39,6 @@ Derleme başarılı olduğunda ana dizinde `libft.a` isimli statik kütüphane o
 
 # Başka Projelerde Kullanımı
 
-
 Öncelikle `libft.h` başlık dosyasını projenize dahil edin:
 
 ```c
@@ -201,7 +200,7 @@ Bu kısmı görmek beni mutlu etti.
 
 Linked list yapıları da bana eğlenceli geldi. Kafamda kutulardan oluşan bir görsel oluşturmak veya bunları deftere, kâğıda çizerek düşünmek oldukça güzeldi.
 
-## Yararlanılan Kaynaklar
+# Yararlanılan Kaynaklar
 
 Her ne kadar birçok kaynağa bakmış olsam da en çok yararlandığım kaynaklar şunlardı:
 
@@ -236,7 +235,7 @@ Bunun dışında aşağıdaki kaynak kodlarını da inceledim.
 */
 ```
 
-## Yapay Zekâ Kullanımı
+# Yapay Zekâ Kullanımı
 
 Proje sürecinde yapay zekâdan özellikle orijinal fonksiyonların davranışlarını, undefined behavior durumlarını ve farklı edge case senaryolarını araştırmak amacıyla destek aldım.
 
