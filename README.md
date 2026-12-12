@@ -186,9 +186,7 @@ Kişisel bilgisayarımda orijinal fonksiyonları kendim yazıp edge case'leri bu
 
 Özellikle `ft_memmove` fonksiyonunda overlap konusunda zorlandım. Çünkü `ft_memmove`, bellek bölgelerinin çakışma ihtimalini de göz önünde bulundurarak kopyalama yapıyor. Bu nedenle if koşulunda overlap olup olmadığını, bir çakışma bulunup bulunmadığını neye göre kontrol etmem gerektiği konusunda zorlandım.
 
-Bir diğer fonksiyon ise `ft_strnstr`.
-
-Bu fonksiyonu hiç sevmiyorum. Havuz projesinde de vardı ve o zaman da hiç sevmiyordum. Çünkü sürekli bir şeyleri kontrol etmeye çalışıyorsun ve çözümü bulmak, özellikle algoritma kısmı, beni zorladı.
+Öncelikle basit fonksiyonları yazarken eğlendim. Özellikle `ft_isprint(int c)` fonksiyonunu geliştirirken macOS işletim sisteminde bulunan `man isprint` dokümantasyonunu inceledim. Burada karakterlerin oktal (8 tabanlı) gösterimlerinin kullanıldığını fark ettim ve kendi fonksiyonumda da bu gösterimden yararlandım. Bu süreçte, derleyicinin oktal olarak yazılan sayıları arka planda nasıl yorumladığını ve ondalık (decimal) değerlere nasıl dönüştürdüğünü merak ederek radix (sayı tabanı) kavramını öğrenme fırsatı buldum.
 
 # En Sevdiğim Kısımlar
 
