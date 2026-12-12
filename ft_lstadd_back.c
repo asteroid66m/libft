@@ -6,7 +6,7 @@
 /*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:20:11 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/12 02:07:41 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/12 05:08:11 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,8 +23,5 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 		*lst = new;
 		return ;
 	}
-	temp = *lst;
-	while (temp->next)
-		temp = temp->next;
-	temp->next = new;
+	ft_lstlast(*lst)->next = new;
 }
