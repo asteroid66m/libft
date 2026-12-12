@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strjoin.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
+/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 18:03:01 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/11 10:13:02 by muhammek         ###   ########.tr       */
+/*   Updated: 2026/12/12 00:27:47 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,6 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	size_t	s1len;
 	size_t	s2len;
 	char	*p;
-	size_t	i;
 
 	if (!s1 || !s2)
 		return (NULL);

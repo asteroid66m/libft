@@ -6,11 +6,9 @@
 /*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 21:28:34 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/03 16:11:12 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 21:13:46 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include <libft.h>
 
 int	ft_isdigit(int c)
 {

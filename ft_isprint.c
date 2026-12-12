@@ -6,11 +6,9 @@
 /*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 21:52:24 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/10 03:27:02 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 21:13:50 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_isprint(int c)
 {

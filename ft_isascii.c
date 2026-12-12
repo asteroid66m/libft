@@ -6,11 +6,9 @@
 /*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 21:44:30 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/03 18:06:08 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 21:13:01 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_isascii(int c)
 {

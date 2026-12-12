@@ -6,7 +6,7 @@
 /*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:15:32 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/07 16:18:04 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/12 02:31:06 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ t_list	*ft_lstlast(t_list *lst)
 {
 	if (!lst)
 		return (NULL);
-	while (lst->next->next)
+	while (lst->next)
 		lst = lst->next;
 	return (lst);
 }

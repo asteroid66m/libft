@@ -6,11 +6,10 @@
 /*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 11:06:48 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/07 16:08:04 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 21:15:08 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
 #include <unistd.h>
 
 void	ft_putchar_fd(char c, int fd)

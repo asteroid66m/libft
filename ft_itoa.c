@@ -3,15 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
+/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 20:43:17 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/11 10:13:01 by muhammek         ###   ########.tr       */
+/*   Updated: 2026/12/12 00:22:27 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdint.h>
+#include <stdlib.h>
 
 static size_t	ft_mod(int n)
 {

@@ -6,7 +6,7 @@
 /*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 14:26:42 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/07 22:24:39 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/12 00:24:41 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-	unsigned char	*pd;
-	unsigned char	*ps;
-	size_t			i;
+	unsigned char		*pd;
+	const unsigned char	*ps;
+	size_t				i;
 
 	if (!n)
 		return (dest);

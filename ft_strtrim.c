@@ -3,20 +3,21 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
+/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 23:49:05 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/11 10:58:29 by muhammek         ###   ########.tr       */
+/*   Updated: 2026/12/12 00:34:34 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdint.h>
+#include <stdlib.h>
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
-	size_t is;
-	size_t ie;
+	size_t	is;
+	size_t	ie;
 	char	*p;
 
 	if (!s1 || !set)

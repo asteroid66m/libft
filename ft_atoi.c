@@ -3,14 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
+/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 20:05:52 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/11 10:13:05 by muhammek         ###   ########.tr       */
+/*   Updated: 2026/12/12 00:20:40 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stdlib.h>
 
 int	ft_atoi(const char *str)
 {

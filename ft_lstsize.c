@@ -6,7 +6,7 @@
 /*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 15:46:18 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/07 16:14:49 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/12 02:43:30 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ unsigned int	ft_lstsize(t_list *lst)
 	if (!lst)
 		return (0);
 	i = 0;
-	while (lst->next)
+	while (lst)
 	{
 		i++;
 		lst = lst->next;

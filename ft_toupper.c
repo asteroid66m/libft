@@ -6,11 +6,9 @@
 /*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 21:55:16 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/04 10:36:16 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/11 21:18:24 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_toupper(int c)
 {

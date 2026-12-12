@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strncmp.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: muhammek <muhammek@student.42kocaeli.com.tr>+#+ +:+       +#+        */
+/*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 07:17:35 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/11 10:13:09 by muhammek         ###   ########.tr       */
+/*   Updated: 2026/12/12 02:35:54 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,14 +20,16 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 
 	if (!n)
 		return (0);
-	ps1 = s1;
-	ps2 = s2;
+	ps1 = (const unsigned char *)s1;
+	ps2 = (const unsigned char *)s2;
 	i = 0;
 	while (i < n && *(ps1 + i) != '\0' && *(ps2 + i) != '\0')
 	{
 		if (*(ps1 + i) != *(ps2 + i))
-			return ((int)*(ps1 + i) - (int)*(ps2 + i));
+			return (*(ps1 + i) - *(ps2 + i));
 		i++;
 	}
-	return ((int)*(ps1 + i) - (int)*(ps2 + i));
+	if (i == n)
+		return (0);
+	return (*(ps1 + i) - *(ps2 + i));
 }

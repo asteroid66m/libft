@@ -67,10 +67,10 @@ static size_t	ft_wordgroup(const char *s, char c)
 
 char	**ft_split(char const *s, char c)
 {
-	size_t		blok;
-	char		**p;
-	size_t		i;
-	size_t		j;
+	size_t	blok;
+	char	**p;
+	size_t	i;
+	size_t	j;
 
 	if (!s)
 		return (NULL);
