@@ -6,7 +6,7 @@
 /*   By: muhammek@student.42kocaeli.com.tr          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 21:35:32 by muhammek          #+#    #+#             */
-/*   Updated: 2026/12/12 04:46:12 by muhammek         ###   ########.fr       */
+/*   Updated: 2026/12/12 05:22:23 by muhammek         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int	ft_isalnum(int c)
 {
-	if (ft_isalnum(c) || ft_isdigit(c))
+	if (ft_isalpha(c) || ft_isdigit(c))
 		return (1);
 	return (0);
 }
